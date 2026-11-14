@@ -14,7 +14,7 @@
 - Prices updated: November 2026
 
 ## Pricing
-Flat tow rate by city, first 3 miles included, then $5 per mile. Every service dispatched between 10pm and 6am (Mon–Sat) adds a $30 after-hours surcharge. Prices are quoted on the phone before dispatch.
+Flat tow rate by city, first 3 miles included, then $5 per mile. Every service dispatched between 10pm and 6am (Mon–Sat) adds a $40 after-hours surcharge. Prices are quoted on the phone before dispatch.
 
 | City | Day | 10pm–6am |
 |---|---|---|
@@ -39,7 +39,7 @@ Flat tow rate by city, first 3 miles included, then $5 per mile. Every service d
 | Lake Forest | $110 | $140 |
 | Corona del Mar | $115 | $145 |
 
-EV tows include dollies and labor, except the Audi e-tron GT, Porsche Taycan, Lucid, Hummer EV and Cadillac Escalade EV (quoted by phone). Expedited service is available for an additional $35 when applicable.
+EV tows are $150 ($190 from 10pm to 6am), dollies and labor included, except the Audi e-tron GT, Porsche Taycan, Lucid, Hummer EV and Cadillac Escalade EV (quoted by phone). Expedited service is available for an additional $35 when applicable.
 
 Roadside services: jump start $85 (battery tested on site); lockout from $85; tire change from $85; gas delivery from $55 plus fuel; battery replacement $75–$150 depending on vehicle; winch-out $150 for the first 30 minutes (extra time advised on scene); extra positioning in parking garages or tight spots adds $45.
 
