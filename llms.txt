@@ -32,6 +32,7 @@ Flat tow rate by city, first 3 miles included, then $5 per mile. Every service d
 | East Garden Grove | $90 | $130 |
 | Irvine | $95 | $135 |
 | Anaheim | $95 | $135 |
+| Fountain Valley | $95 | $135 |
 | Los Alamitos | $100 | $140 |
 | Long Beach (east of the Traffic Circle) | $100 | $140 |
 | Newport Beach | $100 | $140 |
@@ -48,6 +49,7 @@ Roadside services: jump start $85 (battery tested on site); lockout from $85; ti
 - [Home — 24-hour towing in Huntington Beach](https://www.guardiantowingservice.com/): services, full price table, hours, service-area map, FAQ, request form
 
 ## Towing by city
+- [Fountain Valley](https://www.guardiantowingservice.com/towing-fountain-valley): flat $95 tow
 - [Westminster](https://www.guardiantowingservice.com/towing-westminster): flat \$80 tow
 - [Garden Grove](https://www.guardiantowingservice.com/towing-garden-grove): flat \$85 tow
 - [Stanton](https://www.guardiantowingservice.com/towing-stanton): flat \$85 tow
