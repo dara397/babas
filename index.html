@@ -337,6 +337,40 @@
     .trustbar .push{margin-left:0}
     .footer-contact{margin-left:0;text-align:left}
   }
+  /* Launch-standard fixes (Dec 2026) */
+  .sticky-call{display:none}
+  .field-error{display:none;font-size:13px;letter-spacing:normal;text-transform:none;font-weight:500;color:#FCA5A5}
+  .field.has-error .field-error{display:block}
+  .field.has-error input,.field.has-error select,.field.has-error textarea{border-color:#F87171}
+  .form-error{grid-column:span 2;margin:0;padding:14px 16px;border-radius:10px;background:rgba(248,113,113,.12);border:1px solid rgba(248,113,113,.45);color:#FDE2E2;font-size:15px;line-height:1.55}
+  .form-error a{color:#fff;font-weight:700;text-decoration:underline}
+  .btn-submit[disabled]{opacity:.7;cursor:progress}
+  .btn-submit .spin{display:none;width:16px;height:16px;border:2px solid rgba(255,255,255,.45);border-top-color:#fff;border-radius:50%;margin-right:10px;vertical-align:-3px;animation:gt-spin .8s linear infinite}
+  .btn-submit.is-loading .spin{display:inline-block}
+  @keyframes gt-spin{to{transform:rotate(360deg)}}
+  .nav-link,.btn-call{white-space:nowrap}
+  @media (max-width:1100px){
+    .nav-link[href="#about"]{display:none}
+  }
+  @media (max-width:860px){
+    .header-status{display:none}
+    .hero-status-m{display:inline-flex}
+  }
+  @media (max-width:760px) and (min-width:641px){
+    .brand-loc{display:none}
+  }
+  @media (max-width:640px){
+    .hero-inner > div:first-child{display:flex;flex-direction:column;align-items:flex-start}
+    .hero-inner > div:first-child > *{max-width:100%}
+    .hero-sub{margin-bottom:28px}
+    .hero-ctas{width:100%;margin-bottom:28px}
+    .btn-call-big,.btn-outline{width:100%;text-align:center;align-items:center}
+    .hero-summary{order:1;margin:0}
+    .form-error{grid-column:auto}
+    .site-footer{padding-bottom:72px}
+    .sticky-call{display:flex;position:fixed;left:16px;right:16px;bottom:14px;z-index:60;align-items:center;justify-content:center;gap:10px;background:var(--green);color:#fff;font-weight:700;font-size:17px;padding:15px;border-radius:14px;box-shadow:0 10px 28px rgba(0,0,0,.28)}
+    .sticky-call:hover{color:#fff}
+  }
 </style>
 <noscript><style>.hero-thumbs{display:none}</style></noscript>
 <script type="application/ld+json">
@@ -424,6 +458,7 @@
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
+(function(){var c=null;try{c=localStorage.getItem('gt_consent')}catch(e){}var g=c==='granted'?'granted':'denied';gtag('consent','default',{analytics_storage:g,ad_storage:g,ad_user_data:g,ad_personalization:g});})();
 gtag('js', new Date());
 gtag('config', 'G-V5JV5PY8JR');
 gtag('config', 'G-N8Z477X5NJ');
@@ -448,7 +483,7 @@ document.addEventListener('click', function (e) {
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="#top" aria-label="Guardian Towing Services — home">
-      <img src="assets/logo.png" alt="Guardian Towing Services logo" width="1351" height="1164">
+      <img src="assets/logo.webp" alt="Guardian Towing Services logo" width="279" height="240">
       <span class="brand-loc">Huntington Beach<br>California</span>
     </a>
     <span class="flag-live header-status"><span class="dot"></span>Mon–Sat 24 hours · Sun 7am–3pm</span>
@@ -833,16 +868,19 @@ document.addEventListener('click', function (e) {
           <input type="hidden" name="_subject" value="New tow request from your website">
           <input type="hidden" name="_template" value="table">
           <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_next" value="https://www.guardiantowingservice.com/">
+          <input type="hidden" name="_next" value="https://www.guardiantowingservice.com/thank-you">
           <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
           <label class="field">Name
-            <input type="text" name="name" placeholder="Your name" autocomplete="name" required>
+            <input type="text" name="name" placeholder="Your name" autocomplete="name" required aria-describedby="err-name">
+            <span class="field-error" id="err-name" role="alert"></span>
           </label>
           <label class="field">Phone
-            <input type="tel" name="phone" placeholder="(000) 000-0000" autocomplete="tel" required>
+            <input type="tel" name="phone" placeholder="(000) 000-0000" autocomplete="tel" required aria-describedby="err-phone">
+            <span class="field-error" id="err-phone" role="alert"></span>
           </label>
           <label class="field span2">Where is the vehicle?
-            <input type="text" name="location" placeholder="Address, cross streets, or landmark" required>
+            <input type="text" name="location" placeholder="Address, cross streets, or landmark" required aria-describedby="err-location">
+            <span class="field-error" id="err-location" role="alert"></span>
           </label>
           <label class="field">What do you need?
             <select name="service">
@@ -860,13 +898,9 @@ document.addEventListener('click', function (e) {
           <label class="field span2">Details
             <textarea name="details" rows="3" placeholder="Tight garage, no keys, flat tire — anything we should know"></textarea>
           </label>
-          <button class="btn-submit" type="submit">Send request</button>
+          <p class="form-error" id="form-error" role="alert" hidden>We couldn't send your request just now. Please call <a href="tel:+17145845600">(714) 584-5600</a>, it's the fastest way to reach us. Your details are still in the form if you want to try again.</p>
+          <button class="btn-submit" type="submit"><span class="spin" aria-hidden="true"></span><span class="lbl">Send request</span></button>
         </form>
-        <div class="form-success" id="form-success">
-          <div class="t">Request received</div>
-          <p>We'll call you right back. If it's urgent, call (714) 584-5600 now.</p>
-          <button class="btn-ghost" type="button" id="send-another">Send another</button>
-        </div>
       </div>
     </div>
   </section>
@@ -875,13 +909,13 @@ document.addEventListener('click', function (e) {
 
 <footer class="site-footer">
   <div class="footer-inner">
-    <img src="assets/logo.png" alt="Guardian Towing Services logo" width="1351" height="1164">
+    <img src="assets/logo.webp" alt="Guardian Towing Services logo" width="279" height="240">
     <div class="footer-lines">
       <div class="footer-name">Guardian Towing Services</div>
-      <div>Huntington Beach, CA · Open 24 hours · Sun 7:00 AM – 3:00 PM</div>
+      <div>7402 Center Ave, Huntington Beach, CA 92647 · Open 24 hours Mon–Sat · Sun 7:00 AM – 3:00 PM</div>
       <nav class="areas" aria-label="Service areas"><a href="/" aria-current="page">Huntington Beach</a><a href="/towing-fountain-valley">Fountain Valley</a><a href="/towing-westminster">Westminster</a><a href="/towing-garden-grove">Garden Grove</a><a href="/towing-stanton">Stanton</a><a href="/towing-santa-ana">Santa Ana</a><a href="/towing-seal-beach">Seal Beach</a><a href="/towing-cypress">Cypress</a><a href="/towing-costa-mesa">Costa Mesa</a><a href="/towing-buena-park">Buena Park</a><a href="/towing-irvine">Irvine</a><a href="/towing-los-alamitos">Los Alamitos</a><a href="/towing-newport-beach">Newport Beach</a><a href="/towing-long-beach">Long Beach</a><a href="/towing-lakewood">Lakewood</a></nav>
       <nav class="svc-links" aria-label="Services"><a href="/roadside-assistance">Roadside assistance</a><a href="/winch-out-service">Winch-out</a><a href="/parking-garage-towing">Parking garage towing</a><a href="/jump-start-service">Jump start &amp; battery</a><a href="/lockout-service">Lockouts</a><a href="/motorcycle-towing">Motorcycle towing</a><a href="/exotic-car-towing">Exotic &amp; luxury car towing</a></nav>
-      <div style="font-size:12px;opacity:.65;margin-top:10px">This site uses Google Analytics to count visits and call-button taps.</div>
+      <div style="font-size:12px;opacity:.65;margin-top:10px">This site uses Google Analytics to count visits and call-button taps. <a href="/privacy-policy" style="color:inherit;text-decoration:underline">Privacy policy</a> · <a href="/terms" style="color:inherit;text-decoration:underline">Terms</a> · <a href="/privacy-policy#cookies" data-cookie-settings style="color:inherit;text-decoration:underline">Cookie settings</a></div>
     </div>
     <div class="footer-contact">
       <a class="phone" href="tel:+17145845600">(714) 584-5600</a>
@@ -890,6 +924,7 @@ document.addEventListener('click', function (e) {
     </div>
   </div>
 </footer>
+<a class="sticky-call" href="tel:+17145845600"><span class="dot"></span>Call (714) 584-5600</a>
 
 <!-- Structured data: helps Google understand the business, services and hours -->
 <script type="application/ld+json">
@@ -992,24 +1027,54 @@ document.addEventListener('click', function (e) {
       el.innerHTML = '<span class="dot"></span>' + statusText;
     });
 
-    // 2) Ajax form submit → inline success (falls back to normal POST if JS/endpoint unavailable).
+    // 2) Form: inline validation, loading state, error state, then the thank-you page.
     var form = document.getElementById('tow-form');
-    var card = document.getElementById('form-card');
-    var another = document.getElementById('send-another');
-    if (form && card) {
+    if (form) {
+      form.noValidate = true; // JS handles validation; without JS the browser's required checks still apply
+      var btn = form.querySelector('.btn-submit');
+      var lbl = btn.querySelector('.lbl');
+      var formErr = document.getElementById('form-error');
+      var rules = {
+        name: function (v) { return v.trim() ? '' : 'Please enter your name.'; },
+        phone: function (v) { return v.replace(/\D/g, '').length >= 10 ? '' : 'Please enter a phone number we can call back, with area code.'; },
+        location: function (v) { return v.trim() ? '' : 'Tell us where the vehicle is: an address, cross streets or a landmark.'; }
+      };
+      function check(name) {
+        var input = form.elements[name], msg = rules[name](input.value);
+        var field = input.closest('.field'), out = document.getElementById('err-' + name);
+        field.classList.toggle('has-error', !!msg);
+        input.setAttribute('aria-invalid', msg ? 'true' : 'false');
+        out.textContent = msg;
+        return !msg;
+      }
+      Object.keys(rules).forEach(function (n) {
+        form.elements[n].addEventListener('blur', function () { if (this.value) check(n); });
+        form.elements[n].addEventListener('input', function () { if (this.closest('.field').classList.contains('has-error')) check(n); });
+      });
+      function busy(on) {
+        btn.disabled = on;
+        btn.classList.toggle('is-loading', on);
+        btn.setAttribute('aria-busy', on ? 'true' : 'false');
+        lbl.textContent = on ? 'Sending…' : 'Send request';
+      }
+      function failed() { busy(false); formErr.hidden = false; formErr.scrollIntoView({ block: 'nearest' }); }
       form.addEventListener('submit', function (e) {
         e.preventDefault();
+        formErr.hidden = true;
+        var ok = true, first = null;
+        Object.keys(rules).forEach(function (n) { if (!check(n)) { ok = false; first = first || form.elements[n]; } });
+        if (!ok) { first.focus(); return; }
+        busy(true);
         var endpoint = form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/');
         fetch(endpoint, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
-          .then(function (res) {
-            if (res.ok) { card.classList.add('is-sent'); form.reset(); if (window.gtag) gtag('event', 'generate_lead', { form_id: 'tow-form' }); }
-            else { form.submit(); }
+          .then(function (res) { return res.ok ? res.json() : Promise.reject(res.status); })
+          .then(function (d) {
+            if (String(d && d.success) !== 'true') return failed();
+            try { sessionStorage.setItem('gt_lead', '1'); } catch (err) {}
+            window.location.href = '/thank-you';
           })
-          .catch(function () { form.submit(); });
+          .catch(failed);
       });
-    }
-    if (another && card) {
-      another.addEventListener('click', function () { card.classList.remove('is-sent'); });
     }
 
     // 3) Hero slideshow — advances every 7s, thumbnails jump straight to a photo.
@@ -1093,5 +1158,6 @@ document.addEventListener('click', function (e) {
   } else { load(); }
 })();
 </script>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>

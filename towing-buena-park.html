@@ -187,12 +187,16 @@
     .sticky-call:hover{color:#fff}
   }
 
+  /* Launch-standard fixes (Dec 2026): keep the header on one line at tablet widths */
+  .nav-link,.btn-call{white-space:nowrap}
+  @media (max-width:860px) and (min-width:641px){.brand-loc{display:none}}
 </style>
 <!-- Google Analytics 4: page views + call-button taps -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-V5JV5PY8JR"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
+(function(){var c=null;try{c=localStorage.getItem('gt_consent')}catch(e){}var g=c==='granted'?'granted':'denied';gtag('consent','default',{analytics_storage:g,ad_storage:g,ad_user_data:g,ad_personalization:g});})();
 gtag('js', new Date());
 gtag('config', 'G-V5JV5PY8JR');
 gtag('config', 'G-N8Z477X5NJ');
@@ -216,7 +220,7 @@ document.addEventListener('click', function (e) {
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="/" aria-label="Guardian Towing Services — home">
-      <img src="/assets/logo.png" alt="Guardian Towing Services logo" width="1351" height="1164">
+      <img src="/assets/logo.webp" alt="Guardian Towing Services logo" width="279" height="240">
       <span class="brand-loc">Serving Buena Park<br>California</span>
     </a>
     <nav class="nav" aria-label="Primary">
@@ -323,10 +327,10 @@ document.addEventListener('click', function (e) {
   <div class="footer-inner">
     <div class="footer-lines">
       <div class="footer-name">Guardian Towing Services</div>
-      <div>Based in Huntington Beach, CA · Open 24 hours Mon–Sat · Sun 7:00 AM – 3:00 PM</div>
+      <div>7402 Center Ave, Huntington Beach, CA 92647 · Open 24 hours Mon–Sat · Sun 7:00 AM – 3:00 PM</div>
       <nav class="areas" aria-label="Service areas"><a href="/">Huntington Beach</a><a href="/towing-fountain-valley">Fountain Valley</a><a href="/towing-westminster">Westminster</a><a href="/towing-garden-grove">Garden Grove</a><a href="/towing-stanton">Stanton</a><a href="/towing-santa-ana">Santa Ana</a><a href="/towing-seal-beach">Seal Beach</a><a href="/towing-cypress">Cypress</a><a href="/towing-costa-mesa">Costa Mesa</a><a href="/towing-buena-park" aria-current="page">Buena Park</a><a href="/towing-irvine">Irvine</a><a href="/towing-los-alamitos">Los Alamitos</a><a href="/towing-newport-beach">Newport Beach</a><a href="/towing-long-beach">Long Beach</a><a href="/towing-lakewood">Lakewood</a></nav>
       <nav class="svc-links" aria-label="Services"><a href="/roadside-assistance">Roadside assistance</a><a href="/winch-out-service">Winch-out</a><a href="/parking-garage-towing">Parking garage towing</a><a href="/jump-start-service">Jump start &amp; battery</a><a href="/lockout-service">Lockouts</a><a href="/motorcycle-towing">Motorcycle towing</a><a href="/exotic-car-towing">Exotic &amp; luxury car towing</a></nav>
-      <div style="font-size:12px;opacity:.65;margin-top:10px">This site uses Google Analytics to count visits and call-button taps.</div>
+      <div style="font-size:12px;opacity:.65;margin-top:10px">This site uses Google Analytics to count visits and call-button taps. <a href="/privacy-policy" style="color:inherit;text-decoration:underline">Privacy policy</a> · <a href="/terms" style="color:inherit;text-decoration:underline">Terms</a> · <a href="/privacy-policy#cookies" data-cookie-settings style="color:inherit;text-decoration:underline">Cookie settings</a></div>
     </div>
     <div class="footer-contact">
       <a class="phone" href="tel:+17145845600">(714) 584-5600</a>
@@ -440,5 +444,6 @@ document.addEventListener('click', function (e) {
  ]
 }
 </script>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
