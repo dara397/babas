@@ -14,30 +14,30 @@
 - Payment: cash, Venmo or Zelle (no credit cards)
 - Google rating: 5.0 (48 reviews) — https://maps.google.com/?cid=16830749053161184061
 - Yelp: https://www.yelp.com/biz/guardian-towing-services-huntington-beach
-- Prices updated: November 2026
+- Prices updated: December 2026
 
 ## Pricing
 Flat tow rate by city, first 3 miles included, then $5 per mile. Every service dispatched between 10pm and 6am (Mon–Sat) adds a $40 after-hours surcharge. Prices are quoted on the phone before dispatch.
 
 | City | Day | 10pm–6am |
 |---|---|---|
-| Huntington Beach | $75 | $115 |
-| Westminster | $80 | $120 |
-| Garden Grove | $85 | $125 |
-| Stanton | $85 | $125 |
-| Santa Ana | $85 | $125 |
-| Seal Beach | $85 | $125 |
-| Cypress | $90 | $130 |
-| Costa Mesa | $90 | $130 |
-| Buena Park | $90 | $130 |
-| Tustin | $90 | $130 |
-| East Garden Grove | $90 | $130 |
-| Irvine | $95 | $135 |
-| Anaheim | $95 | $135 |
-| Fountain Valley | $95 | $135 |
-| Los Alamitos | $100 | $140 |
-| Long Beach (east of the Traffic Circle) | $100 | $140 |
-| Newport Beach | $100 | $140 |
+| Huntington Beach | $85 | $125 |
+| Westminster | $90 | $130 |
+| Garden Grove | $90 | $130 |
+| Stanton | $90 | $130 |
+| Santa Ana | $90 | $130 |
+| Seal Beach | $90 | $130 |
+| Cypress | $95 | $135 |
+| Costa Mesa | $95 | $135 |
+| Buena Park | $95 | $135 |
+| Tustin | $95 | $135 |
+| East Garden Grove | $95 | $135 |
+| Irvine | $100 | $140 |
+| Anaheim | $100 | $140 |
+| Fountain Valley | $100 | $140 |
+| Los Alamitos | $105 | $145 |
+| Long Beach (east of the Traffic Circle) | $105 | $145 |
+| Newport Beach | $105 | $145 |
 | Long Beach (west of the Traffic Circle) | $105 | $145 |
 | Lakewood | $105 | $145 |
 | Lake Forest | $110 | $150 |
@@ -51,19 +51,19 @@ Roadside services: jump start $85 (battery tested on site); lockout from $85; ti
 - [Home — 24-hour towing in Huntington Beach](https://www.guardiantowingservice.com/): services, full price table, hours, service-area map, FAQ, request form
 
 ## Towing by city
-- [Fountain Valley](https://www.guardiantowingservice.com/towing-fountain-valley): flat $95 tow
-- [Westminster](https://www.guardiantowingservice.com/towing-westminster): flat \$80 tow
-- [Garden Grove](https://www.guardiantowingservice.com/towing-garden-grove): flat \$85 tow
-- [Stanton](https://www.guardiantowingservice.com/towing-stanton): flat \$85 tow
-- [Santa Ana](https://www.guardiantowingservice.com/towing-santa-ana): flat \$85 tow
-- [Seal Beach](https://www.guardiantowingservice.com/towing-seal-beach): flat \$85 tow, includes Leisure World
-- [Cypress](https://www.guardiantowingservice.com/towing-cypress): flat \$90 tow
-- [Costa Mesa](https://www.guardiantowingservice.com/towing-costa-mesa): flat \$90 tow
-- [Buena Park](https://www.guardiantowingservice.com/towing-buena-park): flat \$90 tow
-- [Irvine](https://www.guardiantowingservice.com/towing-irvine): flat \$95 tow
-- [Los Alamitos](https://www.guardiantowingservice.com/towing-los-alamitos): flat \$100 tow, includes Rossmoor
-- [Newport Beach](https://www.guardiantowingservice.com/towing-newport-beach): flat \$100 tow (Corona del Mar \$115)
-- [Long Beach](https://www.guardiantowingservice.com/towing-long-beach): flat \$100–\$105 tow
+- [Fountain Valley](https://www.guardiantowingservice.com/towing-fountain-valley): flat $100 tow
+- [Westminster](https://www.guardiantowingservice.com/towing-westminster): flat \$90 tow
+- [Garden Grove](https://www.guardiantowingservice.com/towing-garden-grove): flat \$90 tow
+- [Stanton](https://www.guardiantowingservice.com/towing-stanton): flat \$90 tow
+- [Santa Ana](https://www.guardiantowingservice.com/towing-santa-ana): flat \$90 tow
+- [Seal Beach](https://www.guardiantowingservice.com/towing-seal-beach): flat \$90 tow, includes Leisure World
+- [Cypress](https://www.guardiantowingservice.com/towing-cypress): flat \$95 tow
+- [Costa Mesa](https://www.guardiantowingservice.com/towing-costa-mesa): flat \$95 tow
+- [Buena Park](https://www.guardiantowingservice.com/towing-buena-park): flat \$95 tow
+- [Irvine](https://www.guardiantowingservice.com/towing-irvine): flat \$100 tow
+- [Los Alamitos](https://www.guardiantowingservice.com/towing-los-alamitos): flat \$105 tow, includes Rossmoor
+- [Newport Beach](https://www.guardiantowingservice.com/towing-newport-beach): flat \$105 tow (Corona del Mar \$115)
+- [Long Beach](https://www.guardiantowingservice.com/towing-long-beach): flat \$105 tow
 - [Lakewood](https://www.guardiantowingservice.com/towing-lakewood): flat \$105 tow
 
 ## Services
